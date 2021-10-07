@@ -5,7 +5,7 @@ For an example of this take a look at this race report from a 2x 30minute race w
 [Example race report.](https://docs.google.com/spreadsheets/d/1SSMe8Vte0beENZtI6sL49uqkfW1_s01DtV1A2Kuew8s/edit?usp=sharing)
 
 
-## Credentials
+# Credentials
 To use the Google sheets integration you you will need to supply your own API Key.
 This step has to be done only once.
 The API Key should remain secret but you can share them with your team without a problem.
@@ -27,7 +27,7 @@ Once you have done that, you need to follow the next steps:
 
 If you have any trouble with creating the API Key feel free to contact me under schuengel.leonard@gmail.com
 
-## Connecting to a spreadsheet
+# Connecting to a spreadsheet
 To connect to a spreadsheet first create a copy of the template..  
 
 Start ACC Race Control and navigate to the "Race Control" page and click the "Google Sheets API" button to open the configuration window.
@@ -40,43 +40,45 @@ Your default browser should open a new window and ask you to sign in with your g
 Confirm the messages and now ACC Race Control is connected to the spreadsheet.
 A new "Overview" tab will open in the configuration window.
 Click the "Send empty incident" button to send a test incident to the spreadsheet which will be placed in the current sheet target.
-## Race report template
+
+# Race report template
 [You can find the template here](https://docs.google.com/spreadsheets/d/1AM93wWuMfkqVEmOAcOePI7mKKDs0P9aG2tRGzi_QLEA/edit#gid=1062968614)  
 Create a copy of it into your own google drive to modify.
 
-## How to use
-### Sheet target
+# How to use
+## Sheet target
 The tool is designed to target different sheets in the Spreadsheet depending on which session is taking place. During Practice and Qualifying any incidents will be sent to the Practice and Qualifying sheet respectively.  
 During the Race session the tool will count the number of race sessions, race one will be sent to "Race 1", the second to "Race 2" and the third to "Race 3" and so on.  
 The current spreadsheet and the targeted sheet is shown in the header.
 If the target sheet does not match the correct session you can manually change the target sheet in the configuration window in the "overview" tab.
 
-### Greenflag offset
+## Greenflag offset
 The replay of a session will start before the actual session starts. That means the session time of an incident will be some offset away from the replay time. I call this the greenflag offset because it measures the time from the start of the replay to when the green flag is waved.
 Adding the greenflag offset to the session time will give you an approximated replay time accurate withing +-5 seconds.
 
-### Entry list
+## Entry list
 When Race Controll connects to the spreadsheet it will send an entrylist with the driver name and their car number.  
 During team races it will send the full name of each driver and their car number.  
 If a driver connects, their entry will be added to the list.
 Should a driver disconnect their entry will remain in the list.
 
-### Incident information
+## Incident information
 Race Controll will always report the time in the session when a incident occured.  
 Any additional information about an incident will vary depending on the type of the incident.  
 
-For a **collision** incidents Race Control will send a list of all the cars that were involved in the crash.
+### Collision incident
+For a collision incidents Race Control will send a list of all the cars that were involved in the crash.
 It will add the lap number for each car in brackets behind the car number e.g. `513[13] & 123[14]`. Car #513 and car #123 had a collision when car #513 was in lap 13 and #123 was in lap 14.  
 If a car has already finished the session it will show an `[F]` behind the car number.
 Because of limitations from the game, it is sometimes possible that multiple separate incidences will be combined into one.
 This happens mostly at the start of a race when there are lots of incidences in a short time frame.  
 It is also possible that not every car involved in an incident will be listed.
 
-
-For **virtual safety car** incidents Race Control will send an incident to mark the start and the end of the VSC period.
+### VSC incident
+For virtual safety car incidents Race Control will send an incident to mark the start and the end of the VSC period.
 If a car triggers a VSC violation during that period it will be reported with the car number, the speed over the speed limit and the time spend over the speed limit e.g. `512 +15kmh +5.2s`
 
-## Modifying the template or using your own spreadsheet
+# Modifying the template or using your own spreadsheet
 If you plan to use your own spreadsheet you are able to modify which cells the tool will write the incidents to.
 To do so, untick the "Use defaults" checkbox in the configuration window and modify the values to your needs.
 
