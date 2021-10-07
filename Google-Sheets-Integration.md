@@ -29,7 +29,6 @@ If you have any trouble with creating the API Key feel free to contact me under 
 
 ## Connecting to a spreadsheet
 To connect to a spreadsheet first create a copy of the template..  
-You can find the template [here](https://docs.google.com/spreadsheets/d/1AM93wWuMfkqVEmOAcOePI7mKKDs0P9aG2tRGzi_QLEA/edit#gid=1062968614)
 
 Start ACC Race Control and navigate to the "Race Control" page and click the "Google Sheets API" button to open the configuration window.
 Copy the full URL of the spreadsheet you wish to use and paste it into the "Spreadsheet link" text field.
@@ -41,6 +40,9 @@ Your default browser should open a new window and ask you to sign in with your g
 Confirm the messages and now ACC Race Control is connected to the spreadsheet.
 A new "Overview" tab will open in the configuration window.
 Click the "Send empty incident" button to send a test incident to the spreadsheet which will be placed in the current sheet target.
+## Race report template
+[You can find the template here](https://docs.google.com/spreadsheets/d/1AM93wWuMfkqVEmOAcOePI7mKKDs0P9aG2tRGzi_QLEA/edit#gid=1062968614)  
+Create a copy of it into your own google drive to modify.
 
 ## How to use
 ### Sheet target
