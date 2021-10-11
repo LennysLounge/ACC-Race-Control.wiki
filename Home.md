@@ -34,6 +34,8 @@ Gives you a live timing table will lots of data to spectate the race.
 Also gives convinient controls of the camera and hud.  
 Great for broadcasting.
 
+For more info on Live Timing visit the [Live Timing page](https://github.com/LennysLounge/ACC-Race-Control/wiki/Live-Timing-page)
+
 ## Race Control
 The race control page gives you a detailed list of Events that happen during the race.
 It also gives control over the sub systems like the google sheeets api and the virtual safety car.
