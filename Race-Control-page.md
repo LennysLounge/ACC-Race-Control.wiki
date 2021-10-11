@@ -1,1 +1,0 @@
-![RaceControl](https://user-images.githubusercontent.com/25527438/136863413-141d0cc5-e6a3-4d73-8cf4-eeea250f8e6b.PNG)
