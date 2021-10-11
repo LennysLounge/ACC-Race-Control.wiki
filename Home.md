@@ -29,7 +29,7 @@ Click on a the currently selected menu item with the mouse wheel will detach tha
 
 The available pages are:
 ## Live Timing
-![LiveTiming](https://user-images.githubusercontent.com/25527438/136837817-3ad0a8f9-2c7b-4549-814b-6c82548c6753.PNG)  
+![LiveTiming](https://user-images.githubusercontent.com/25527438/136842491-909c69d6-bf6e-47da-84ba-a1bd706120f6.PNG)
 Gives you a live timing table will lots of data to spectate the race.
 Also gives convinient controls of the camera and hud.  
 Great for broadcasting.
@@ -37,7 +37,7 @@ Great for broadcasting.
 For more info on Live Timing visit the [Live Timing page](https://github.com/LennysLounge/ACC-Race-Control/wiki/Live-Timing-page)
 
 ## Race Control
-![RaceControl](https://user-images.githubusercontent.com/25527438/136839368-698e5696-8862-474f-bd24-d819e5b27fa6.PNG)  
+![RaceControl](https://user-images.githubusercontent.com/25527438/136842495-6ecc00b5-71cd-4d2c-9d79-d0aa645cac37.PNG)
 The race control page gives you a detailed list of Events that happen during the race.
 It also gives control over the sub systems like the google sheeets api and the virtual safety car.
 
