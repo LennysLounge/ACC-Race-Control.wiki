@@ -28,18 +28,6 @@ You can switch between the pages using the menu bar at the left hand side of the
 Click on a the currently selected menu item with the mouse wheel will detach that page into a seperate window. Closing that window will reattach it to the main window.
 
 The available pages are:
-## Live Timing
-![LiveTiming](https://user-images.githubusercontent.com/25527438/136842491-909c69d6-bf6e-47da-84ba-a1bd706120f6.PNG)
-Gives you a live timing table will lots of data to spectate the race.
-Also gives convinient controls of the camera and hud.  
-Great for broadcasting.
-
-For more info on Live Timing visit the [Live Timing page](https://github.com/LennysLounge/ACC-Race-Control/wiki/Live-Timing-page)
-
-## Race Control
-![RaceControl](https://user-images.githubusercontent.com/25527438/136842495-6ecc00b5-71cd-4d2c-9d79-d0aa645cac37.PNG)
-The race control page gives you a detailed list of Events that happen during the race.
-It also gives control over the sub systems like the google sheeets api and the virtual safety car.
-
-For more info on the race control page visit the [race control page](https://github.com/LennysLounge/ACC-Race-Control/wiki/Race-Control-page)
+* **[Live Timing page](https://github.com/LennysLounge/ACC-Race-Control/wiki/Live-Timing-page)** gives you lots of data about the race in a live timing tabe aswell as providing you with convenient control over the hud and camera.
+* **[Race control page](https://github.com/LennysLounge/ACC-Race-Control/wiki/Race-Control-page)** has options to control the race. It gives you a detailed list of events and incidents that happen during the session.
 
