@@ -21,4 +21,20 @@ Then you can start the program by running the `Start.bat` file. The program will
 Here you can also adjust the update interval for pulling data from the game. The default value is 250ms or 1/4 of a second. A faster update interval will make the visualisation look more smooth but it will not give you more accuracy. A update interval of less than 30ms is not recommended because it will increase the CPU load and not give additional benifit.
 An update interval of more than 1000s milliseconds in also not recommended because it increases the risk of missing important event during the session.
 
+# Overview
+The program has multiple different pages that give you access to different kinds of information.
+You can switch between the pages using the menu bar at the left hand side of the window.
+
+Click on a the currently selected menu item with the mouse wheel will detach that page into a seperate window. Closing that window will reattach it to the main window.
+
+The available pages are:
+## Live Timing
+Gives you a live timing table will lots of data to spectate the race.
+Also gives convinient controls of the camera and hud.  
+Great for broadcasting.
+
+## Race Control
+The race control page gives you a detailed list of Events that happen during the race.
+It also gives control over the sub systems like the google sheeets api and the virtual safety car.
+
 
