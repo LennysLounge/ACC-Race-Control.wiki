@@ -41,9 +41,10 @@ A Red color indicates an invalid lap.
 * **t/pit**: The total time spent in the pits during the last pitstop from pitentry line to pitexit line.
 * **t/stopped**: The total time spend stopped during the last pitstop.
 * **Speed Trap**: Highest speed at the speed trap line. Speed trap is placed at the fastest part of the track.
-* **Sting** (1): The time since the last pitstop.
+* **Stint** (1): The time since the last pitstop.
 * **Category**: The Category of the driver. Either "Platinum", "Gold", "Silver" or "Bronze".
 * **Class**: The class of the car. Either "GT3", "GT4", "Super Trofeo" or "Porsche Cup".
 * **Car**: The name of the car.
 
+(1) These columns may not be accurate if Race Control is connected after the race has already started. If for example Race Control connects to the game 2 laps into a race, it is impossible for it to know the starting position or whether a car has already done a pitstop. In this case Race Control will put a "*" behind the number to indicate this fact.
 
