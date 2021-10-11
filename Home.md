@@ -37,7 +37,9 @@ Great for broadcasting.
 For more info on Live Timing visit the [Live Timing page](https://github.com/LennysLounge/ACC-Race-Control/wiki/Live-Timing-page)
 
 ## Race Control
+![RaceControl](https://user-images.githubusercontent.com/25527438/136839368-698e5696-8862-474f-bd24-d819e5b27fa6.PNG)  
 The race control page gives you a detailed list of Events that happen during the race.
 It also gives control over the sub systems like the google sheeets api and the virtual safety car.
 
+For more info on the race control page visit the [race control page](https://github.com/LennysLounge/ACC-Race-Control/wiki/Race-Control-page)
 
