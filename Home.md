@@ -29,6 +29,7 @@ Click on a the currently selected menu item with the mouse wheel will detach tha
 
 The available pages are:
 ## Live Timing
+![LiveTiming](https://user-images.githubusercontent.com/25527438/136837817-3ad0a8f9-2c7b-4549-814b-6c82548c6753.PNG)  
 Gives you a live timing table will lots of data to spectate the race.
 Also gives convinient controls of the camera and hud.  
 Great for broadcasting.
