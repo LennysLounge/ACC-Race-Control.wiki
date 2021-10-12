@@ -14,16 +14,28 @@ https://developers.google.com/workspace/guides/create-project
 
 Once you have done that, you need to follow the next steps:
 
-1. Open your project and navigate to "API's & Services" -> "OAuth consent screen.
-2. Select external and click create
-3. Add an App name and an email adress and click continue
-4. Click Add or remove scopes
-5. Add the "See, edit create and delete spreadsheets" scope
-6. Save and continue through the rest
-7. Navigate to "Credentials"
-8. Click on "+Create Credentials" -> "OAuth client ID"
-9. Select Application type "Desktop app", give it a nice name and click create
-10. Download the credentials file and place it into the "Google Sheets API Key" folder
+Creating the  API is done in three steps:
+
+**A) Add the Google Sheets API to your project**
+1. Open your project and navigate to "API & Services"-> Library
+2. Search for "Google Sheets API".
+3. Click on it and enable it.
+
+**B) Configure your OAuth consent screen.**
+1. Navigate to "API's & Services" -> "OAuth consent screen.
+2. Select external and click create.
+3. Add an App name and an email adress and click continue.
+4. Click Add or remove scopes.
+5. Add the "See, edit create and delete spreadsheets" scope from the Google Sheets API.
+Save and continue through the rest.
+
+**C) Create the API Key**
+1. Navigate to "API & Services" -> "Credentials" -> "+Create Credentials" -> "OAuth client ID".
+2. Select Application type "Desktop app", give it a nice name and click create.
+3. Download the credentials file and place it into the "Google Sheets API Key" folder.
+4. Rename file to "credentials.json".
+
+or **[ watch this short video](https://youtu.be/bX7pMK6x0bg)**.
 
 If you have any trouble with creating the API Key feel free to contact me under schuengel.leonard@gmail.com
 
