@@ -54,7 +54,7 @@ A new "Overview" tab will open in the configuration window.
 Click the "Send empty incident" button to send a test incident to the spreadsheet which will be placed in the current sheet target.
 
 # Race report template
-[You can find the template here](https://docs.google.com/spreadsheets/d/1AM93wWuMfkqVEmOAcOePI7mKKDs0P9aG2tRGzi_QLEA/edit#gid=1062968614)  
+[You can find the template here](https://docs.google.com/spreadsheets/d/1BrVFWEyn4Ss9XkJY_psJ79HeA1OQ7ndlLVjis0MORo8/edit#gid=1062968614)  
 Create a copy of it into your own google drive to modify.
 
 # How to use
