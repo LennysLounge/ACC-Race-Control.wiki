@@ -60,4 +60,8 @@ For more info look at the **[google sheets integration page](https://github.com/
 
 
 # Replay time
+It is possible for the game to get stuck in a state where the replay time cannot be calculated correctly.
+In this case Race Control can automatically find the correct replay time.  
+A message will appear at the top of the race control page asking you to start a search for the replay.
+This will take between 10 and 30 seconds during which a green status bar will appear at the top and the game will start multiple short instant replays to find the correct replay time.
 
