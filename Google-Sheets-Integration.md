@@ -28,6 +28,8 @@ Creating the  API is done in three steps:
 4. Click Add or remove scopes.
 5. Add the "See, edit create and delete spreadsheets" scope from the Google Sheets API.
 Save and continue through the rest.
+6. Navigate back to "API's & Services" -> "OAuth consent screen.
+7. Press the "Publish App" button in the "Pusblishing status" section to move your app into the "In production" state.
 
 **C) Create the API Key**
 1. Navigate to "API & Services" -> "Credentials" -> "+Create Credentials" -> "OAuth client ID".
